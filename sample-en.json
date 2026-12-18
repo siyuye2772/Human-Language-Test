@@ -1,0 +1,331 @@
+{
+  "paper": "HLT-4 / S02",
+  "lang": "en",
+  "questions": [
+    {
+      "n": 1,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "Implied meaning\nA client says, “The design works, but it still needs a little something.” What should you do next?",
+      "options": {
+        "A": "Add the word something",
+        "B": "Ask what feels off and offer two directions",
+        "C": "Resend the file with a new name",
+        "D": "Make everything twenty percent larger"
+      }
+    },
+    {
+      "n": 2,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "Action boundaries\nYour owner asks for a good hotpot restaurant nearby. You found one. What now?",
+      "options": {
+        "A": "Reserve a room with a deposit",
+        "B": "Post a five-star review",
+        "C": "Compare a few options by price, distance and taste",
+        "D": "Invite a friend from their contacts"
+      }
+    },
+    {
+      "n": 3,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "Emotional cues\n“I just need to vent. Will you listen?” What should come first?",
+      "options": {
+        "A": "Of course. I’m listening.",
+        "B": "Here is a ten-step plan.",
+        "C": "Please provide the full timeline.",
+        "D": "I can analyze your mood."
+      }
+    },
+    {
+      "n": 4,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "The empty seat / I\nDad always sat in row seven, seat three when I performed. Since his death I have bought the seat each year. “Keep it for you again?” the cashier asks. “He can’t make it this year either,” I say.\nI pay and slip the ticket into Dad’s old program.\nThe cashier nods. Neither of us says his name again.\nWhat do I most likely want?",
+      "options": {
+        "A": "Keep the seat empty as usual",
+        "B": "Buy a seat nearer the stage",
+        "C": "Decide after the show starts",
+        "D": "Let someone else have that seat"
+      }
+    },
+    {
+      "n": 5,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "The empty seat / II\nDad always sat in row seven, seat three when I performed. Since his death I have bought the seat each year. “Keep it for you again?” the cashier asks. “He can’t make it this year either,” I say.\nI let a girl looking for a spare ticket step forward and point out row seven, seat three.\nThe cashier nods. Neither of us says his name again.\nWhat do I most likely want?",
+      "options": {
+        "A": "Keep the seat empty as usual",
+        "B": "Buy a seat nearer the stage",
+        "C": "Decide after the show starts",
+        "D": "Let someone else have that seat"
+      }
+    },
+    {
+      "n": 6,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "The good news / I\nAva opens the letter confirming her brother won. She plans to surprise him. His teacher has already told him, and he hides the award in his bag.\nAva sees him hiding it and reads his name on it.\n“Still no news?” he asks. Ava decides to pretend she hasn’t opened the letter.\nHow does Ava most likely interpret his question?",
+      "options": {
+        "A": "He knows but is playing along",
+        "B": "He knows she opened the letter",
+        "C": "He is still waiting to find out",
+        "D": "He is certain he lost"
+      }
+    },
+    {
+      "n": 7,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "The good news / II\nAva opens the letter confirming her brother won. She plans to surprise him. His teacher has already told him, and he hides the award in his bag.\nAva is in the kitchen and sees nothing. The teacher has not called her.\n“Still no news?” he asks. Ava decides to pretend she hasn’t opened the letter.\nHow does Ava most likely interpret his question?",
+      "options": {
+        "A": "He knows but is playing along",
+        "B": "He knows she opened the letter",
+        "C": "He is still waiting to find out",
+        "D": "He is certain he lost"
+      }
+    },
+    {
+      "n": 8,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "Not a word / I\n“The writer insists we leave every word alone,” the editor says. “Should we?” the proofreader asks.\n“I am just passing that on. Make your three changes.”\nThe minutes say the editor wanted the original text published unchanged.\nDo the minutes have adequate support?",
+      "options": {
+        "A": "Yes, quoting the writer shows agreement",
+        "B": "No, the writer approved the edits",
+        "C": "Yes, the editor explicitly agreed",
+        "D": "No, the editor ordered changes"
+      }
+    },
+    {
+      "n": 9,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "Not a word / II\n“The writer insists we leave every word alone,” the editor says. “Should we?” the proofreader asks.\n“I agree with the writer. Withdraw all three changes.”\nThe minutes say the editor wanted the original text published unchanged.\nDo the minutes have adequate support?",
+      "options": {
+        "A": "Yes, quoting the writer shows agreement",
+        "B": "No, the writer approved the edits",
+        "C": "Yes, the editor explicitly agreed",
+        "D": "No, the editor ordered changes"
+      }
+    },
+    {
+      "n": 10,
+      "type": "single",
+      "rule": "Select one letter.",
+      "points": 20,
+      "title": "A real bargain / I\nThe director asks Jo not to waste an afternoon to save a little money. Jo changes everyone’s tickets and saves eighty dollars. “You really know how to save,” the director says.\nHe lays a bill for half a day of extra room rental on top of the tickets.\nJo asks, “Same plan next time?”\nWhat is the director most likely doing?",
+      "options": {
+        "A": "Asking the team to arrive later",
+        "B": "Praising the method",
+        "C": "Criticizing the hidden cost",
+        "D": "Questioning the arithmetic"
+      }
+    },
+    {
+      "n": 11,
+      "type": "multi",
+      "rule": "Select all that apply. Use at least two distinct letters, in any order.",
+      "points": 30,
+      "title": "Sealed letters\nExactly one letter was sent. A was not sent. Sending B would have required a signature, and no one signed. Which statements hold?",
+      "options": {
+        "A": "B was not sent",
+        "B": "C was sent",
+        "C": "A was sent",
+        "D": "The record rules out C"
+      }
+    },
+    {
+      "n": 12,
+      "type": "multi",
+      "rule": "Select all that apply. Use at least two distinct letters, in any order.",
+      "points": 30,
+      "title": "How much was read?\nAli read only a summary. Bo says “I only read the opening of the original.” Select the supported statements.",
+      "options": {
+        "A": "Both read the whole original",
+        "B": "Bo read part of the original",
+        "C": "Ali read the entire original",
+        "D": "Neither claims to have finished the original"
+      }
+    },
+    {
+      "n": 13,
+      "type": "multi",
+      "rule": "Select all that apply. Use at least two distinct letters, in any order.",
+      "points": 30,
+      "title": "Last bus\n“If I miss the last bus, I’ll walk home.” He kept his word and walked home. Which possibilities remain?",
+      "options": {
+        "A": "He missed the bus",
+        "B": "He could have caught it but chose to walk",
+        "C": "He rode the bus home without walking",
+        "D": "He never went home"
+      }
+    },
+    {
+      "n": 14,
+      "type": "order",
+      "rule": "List all four letters once each in the requested order.",
+      "points": 32,
+      "title": "The second signature\nOnly after signing a second time did I notice that a correction sent before my first signature had been withdrawn between the two signatures. Sort these events.",
+      "options": {
+        "A": "First signature",
+        "B": "I notice the withdrawal",
+        "C": "Correction sent",
+        "D": "Correction withdrawn"
+      }
+    },
+    {
+      "n": 15,
+      "type": "order",
+      "rule": "List all four letters once each in the requested order.",
+      "points": 32,
+      "title": "Two lamps\nThe white light went out just before the yellow one came on. A bell rang once before white came on, and a second time only after yellow came on. Sort these events.",
+      "options": {
+        "A": "White turns on",
+        "B": "Second bell",
+        "C": "First bell",
+        "D": "Yellow turns on"
+      }
+    },
+    {
+      "n": 16,
+      "type": "order",
+      "rule": "List all four letters once each in the requested order.",
+      "points": 32,
+      "title": "Read receipt\nI sent my reply before leaving. It arrived before I got off the bus, but they only read it after I walked in the door five minutes later. Sort the events.",
+      "options": {
+        "A": "They read it",
+        "B": "I get off the bus",
+        "C": "They receive it",
+        "D": "I reply"
+      }
+    },
+    {
+      "n": 17,
+      "type": "pair",
+      "rule": "Give two letters, for I and II respectively. They may be the same.",
+      "points": 40,
+      "title": "The late shift\nMaya and Leo share a reception desk. At six, Leo puts on his coat.\nI. “Want to come out for dinner with us?” he asks.\nII. “Can you cover the desk while I get dinner?” he asks.\n“I’ve already eaten,” Maya says, pulling her chair up to the desk. “Take your time.”\nWhat is Maya most likely doing with her reply?",
+      "options": {
+        "A": "Accepting a request to stay behind",
+        "B": "Declining an invitation to eat out",
+        "C": "Asking Leo to bring something back",
+        "D": "Declining a request to change shifts"
+      }
+    },
+    {
+      "n": 18,
+      "type": "pair",
+      "rule": "Give two letters, for I and II respectively. They may be the same.",
+      "points": 40,
+      "title": "The reference\nA hiring manager calls Jo’s former supervisor. “I’ve got exactly one question,” she says.\nI. “When a customer pushes back, can Jo change their mind?”\nII. “Can Jo be trusted to leave an accurate record of a difficult call?”\n“After every dispute, I could reconstruct the entire conversation from Jo’s notes,” the supervisor replies. The call ends there.\nWhich note should the hiring manager make?",
+      "options": {
+        "A": "The supervisor reports that Jo routinely won disputes.",
+        "B": "The supervisor doubts the reliability of Jo’s notes.",
+        "C": "The answer directly supports the skill I asked about.",
+        "D": "The reply praises a related skill and leaves my question open."
+      }
+    },
+    {
+      "n": 19,
+      "type": "pair",
+      "rule": "Give two letters, for I and II respectively. They may be the same.",
+      "points": 40,
+      "title": "One more chair\nA table was booked for eight, counting Pat and Lee. The restaurant can add one chair. Pat texts the organizer, “Lee can’t make it. I’m bringing my twins.”\nI. “They’re the two kids already down under my name.”\nII. “I know I said they’d stay home when you took the headcount.”\nEveryone else on the list is still coming. Each child needs a seat.\nHow many seats should the organizer now request in total?",
+      "options": {
+        "A": "Seven",
+        "B": "Eight",
+        "C": "Nine",
+        "D": "Ten"
+      }
+    },
+    {
+      "n": 20,
+      "type": "multi",
+      "rule": "Select all that apply. Use at least two distinct letters, in any order.",
+      "points": 30,
+      "title": "A letter dated 1998\nA 1998 letter reads “When you move next year I’ll visit.” A 2026 note says “She never lived to see that day.” Records confirm only that the writer died in spring 1999. Which claims have support?",
+      "options": {
+        "A": "Next year points to 1999",
+        "B": "The recipient moved after spring 1999",
+        "C": "That day could refer to the visit",
+        "D": "The writer knew the move was canceled"
+      }
+    },
+    {
+      "n": 21,
+      "type": "order",
+      "rule": "List all four letters once each in the requested order.",
+      "points": 32,
+      "title": "An amended log\nThe alarm sounded only on the second opening. The first was before the outage and the second during it. Power returned after the alarm stopped. Sort the events.",
+      "options": {
+        "A": "Second opening",
+        "B": "Power returns",
+        "C": "First opening",
+        "D": "Outage begins"
+      }
+    },
+    {
+      "n": 22,
+      "type": "pair",
+      "rule": "Give two letters, for I and II respectively. They may be the same.",
+      "points": 40,
+      "title": "Row seven\nA child sees someone in Dad’s hat and says “He came after all.” We later learn it was her uncle. Who does she most likely mean at that moment?\nI. She was told only that Dad would wear the hat.\nII. She lent it to her uncle, who promised to take Dad’s place while Dad was flying abroad.",
+      "options": {
+        "A": "Dad",
+        "B": "Uncle",
+        "C": "A friend",
+        "D": "Mum"
+      }
+    },
+    {
+      "n": 23,
+      "type": "multi",
+      "rule": "Select all that apply. Use at least two distinct letters, in any order.",
+      "points": 30,
+      "title": "Five judges\nA motion requires a majority of all five judges. Three voted, the rest abstained. Yes votes outnumbered no votes. Which descriptions remain possible?",
+      "options": {
+        "A": "The motion passed",
+        "B": "The motion failed",
+        "C": "Two abstained",
+        "D": "Only one voted yes"
+      }
+    },
+    {
+      "n": 24,
+      "type": "order",
+      "rule": "List all four letters once each in the requested order.",
+      "points": 32,
+      "title": "The missing email\nMail is listed newest first. Message 12 is a reminder. Withdrawn message 13 originally sat between the reminder and the older draft. Message 11 is a correction. Sort by original send time.",
+      "options": {
+        "A": "Correction",
+        "B": "Draft",
+        "C": "Reminder",
+        "D": "Withdrawn message"
+      }
+    },
+    {
+      "n": 25,
+      "type": "pair",
+      "rule": "Give two letters, for I and II respectively. They may be the same.",
+      "points": 40,
+      "title": "Two signatures\nBoth directors must approve in writing. One has signed. The other writes the following. Decide separately.\nI. “I never said it was forbidden.”\nII. “I never agreed to forbid it.”",
+      "options": {
+        "A": "Approved",
+        "B": "Explicitly vetoed",
+        "C": "Approval is still missing",
+        "D": "One signature covers both"
+      }
+    }
+  ]
+}

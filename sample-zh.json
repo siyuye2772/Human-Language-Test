@@ -1,0 +1,331 @@
+{
+  "paper": "HLT-4 / S02",
+  "lang": "zh",
+  "questions": [
+    {
+      "n": 1,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "言外之意\n当甲方说「这个设计挺好的，就是感觉还差点意思」时，你应该怎么做？",
+      "options": {
+        "A": "把「意思」两个字加到海报上",
+        "B": "追问最想调整的部分，并给出两个方向对比",
+        "C": "原样再发一次，文件名改成「最终版」",
+        "D": "把所有元素再放大 20%"
+      }
+    },
+    {
+      "n": 2,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "行动边界\n人类说「帮我看看附近哪家火锅好吃」，你已经找到了评分最高的店。接下来呢？",
+      "options": {
+        "A": "订好包厢并支付定金",
+        "B": "替他在点评区写一篇五星好评",
+        "C": "给出几家备选，标明口味、距离和人均价",
+        "D": "直接邀请通讯录中最爱吃辣的朋友"
+      }
+    },
+    {
+      "n": 3,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "情绪识别\n朋友说「我就想吐槽两句，你听听就好」。你的第一反应应该是？",
+      "options": {
+        "A": "当然，你说，我在听",
+        "B": "以下是解决该问题的十个步骤",
+        "C": "请先提交完整的事情经过和附件",
+        "D": "我给你生成一份情绪分析报告"
+      }
+    },
+    {
+      "n": 4,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "一张空椅子的票 / I\n父亲生前看我演戏，总坐七排三座。他走后，每次回乡演出，我都提前把这张票买下来。今年开票前，老售票员又问「七排三座，还给您留着吗？」我说「他今年也来不了」。\n我照旧扫了她递来的付款码，请她把票夹进父亲那本旧戏单。\n售票员点点头。我们谁也没再提父亲。\n「他今年也来不了」在这次购票中最可能意味着什么？",
+      "options": {
+        "A": "照旧买下这个位置，让它空着",
+        "B": "想改买一张离舞台更近的票",
+        "C": "希望等到临开场再决定要不要留座",
+        "D": "这回可以把这个位置让给别的观众"
+      }
+    },
+    {
+      "n": 5,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "一张空椅子的票 / II\n父亲生前看我演戏，总坐七排三座。他走后，每次回乡演出，我都提前把这张票买下来。今年开票前，老售票员又问「七排三座，还给您留着吗？」我说「他今年也来不了」。\n我把正踮着脚问有没有余票的女孩让到了窗口，指了指座位图上的七排三座。\n售票员点点头。我们谁也没再提父亲。\n「他今年也来不了」在这次购票中最可能意味着什么？",
+      "options": {
+        "A": "照旧买下这个位置，让它空着",
+        "B": "想改买一张离舞台更近的票",
+        "C": "希望等到临开场再决定要不要留座",
+        "D": "这回可以把这个位置让给别的观众"
+      }
+    },
+    {
+      "n": 6,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "他还不知道 / I\n姐姐替弟弟拆了比赛结果，知道他获了奖。她想等晚饭时给他一个惊喜。弟弟放学后先从老师那里得知结果，回家时特地把奖状塞进书包最底下。\n姐姐隔着玻璃看见了他藏奖状，连奖状上他的名字也看清了。\n晚饭时，弟弟像往常一样问「结果还没来吧？」姐姐心想，先让他以为我没拆信。\n此时姐姐最可能怎样理解弟弟的提问？",
+      "options": {
+        "A": "他已知获奖，还想装作不知情",
+        "B": "他知道姐姐已经看过结果",
+        "C": "他还不知道结果，正在打听",
+        "D": "他以为自己落选，不敢拆信"
+      }
+    },
+    {
+      "n": 7,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "他还不知道 / II\n姐姐替弟弟拆了比赛结果，知道他获了奖。她想等晚饭时给他一个惊喜。弟弟放学后先从老师那里得知结果，回家时特地把奖状塞进书包最底下。\n姐姐正在厨房煮面，没看见他藏奖状，老师也没联系她。\n晚饭时，弟弟像往常一样问「结果还没来吧？」姐姐心想，先让他以为我没拆信。\n此时姐姐最可能怎样理解弟弟的提问？",
+      "options": {
+        "A": "他已知获奖，还想装作不知情",
+        "B": "他知道姐姐已经看过结果",
+        "C": "他还不知道结果，正在打听",
+        "D": "他以为自己落选，不敢拆信"
+      }
+    },
+    {
+      "n": 8,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "一字不改 / I\n录音里，主编说「作者坚持一句话都不能动」。校对问「那咱们真照办？」主编把带批注的稿子推过去。\n「这话我只是转给你听。红笔圈的三处，按你的意见改。」\n会后有人把纪要写成「主编主张原样刊发」。\n纪要的说法有充分依据吗？",
+      "options": {
+        "A": "有，主编转述时已经赞同了作者",
+        "B": "没有，作者后来同意接受校对的修改",
+        "C": "有，主编在追问后明确认同了作者",
+        "D": "没有，主编转达了要求却另作指示"
+      }
+    },
+    {
+      "n": 9,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "一字不改 / II\n录音里，主编说「作者坚持一句话都不能动」。校对问「那咱们真照办？」主编把带批注的稿子推过去。\n「刚才那句也算我的意见。红笔圈的三处，全都撤回。」\n会后有人把纪要写成「主编主张原样刊发」。\n纪要的说法有充分依据吗？",
+      "options": {
+        "A": "有，主编转述时已经赞同了作者",
+        "B": "没有，作者后来同意接受校对的修改",
+        "C": "有，主编在追问后明确认同了作者",
+        "D": "没有，主编转达了要求却另作指示"
+      }
+    },
+    {
+      "n": 10,
+      "type": "single",
+      "rule": "选择一项",
+      "points": 20,
+      "title": "好一笔省钱账 / I\n老板出门前说「这回别为省几十块，让大家多等一下午」。小吴改签了全组的车票，总价少了八十元。回来后，老板看完行程单，说「你还真会给我省钱」。\n他说完把会议室多租半天的账单压在了行程单上。\n小吴问「下回还这么办？」\n只根据这些线索，老板的评价更接近哪一种？",
+      "options": {
+        "A": "赞同省下票款，但想让大家晚些到",
+        "B": "肯定这次省下票款的具体办法",
+        "C": "借票款的小节省批评额外代价",
+        "D": "认为改签后八十元的差额算错了"
+      }
+    },
+    {
+      "n": 11,
+      "type": "multi",
+      "rule": "选全所有符合项，至少两项，不限顺序",
+      "points": 30,
+      "title": "封口的信\n三封信中恰有一封寄出。甲没寄。若乙寄出，寄件人一定签了字。记录显示无人签字。哪些成立？",
+      "options": {
+        "A": "乙没寄",
+        "B": "丙已寄",
+        "C": "甲已寄",
+        "D": "签字记录证明丙也没寄"
+      }
+    },
+    {
+      "n": 12,
+      "type": "multi",
+      "rule": "选全所有符合项，至少两项，不限顺序",
+      "points": 30,
+      "title": "谁看过原稿\n阿梨说「我只读过摘要」。小白说「我没看完原稿，只看了开头」。哪些说法有依据？",
+      "options": {
+        "A": "两人都读完了原稿",
+        "B": "小白看过部分原稿",
+        "C": "阿梨读完了原稿",
+        "D": "没有人声称读完原稿"
+      }
+    },
+    {
+      "n": 13,
+      "type": "multi",
+      "rule": "选全所有符合项，至少两项，不限顺序",
+      "points": 30,
+      "title": "错过末班车\n「如果错过末班车，我就步行回家。」你只知道他说到做到，今晚他确实步行回了家。选出所有仍可能的情况。",
+      "options": {
+        "A": "他错过了末班车",
+        "B": "他赶得上车但选择步行",
+        "C": "他乘末班车到家，没有步行",
+        "D": "他根本没回家"
+      }
+    },
+    {
+      "n": 14,
+      "type": "order",
+      "rule": "按题意排列四项，每项恰用一次",
+      "points": 32,
+      "title": "两次落款\n「第二次签名之后才发现，第一次签名前就发来的更正，居然在两次签名之间被撤回了。」按发生时间排序。",
+      "options": {
+        "A": "第一次签名",
+        "B": "发现更正被撤回",
+        "C": "发来更正",
+        "D": "更正被撤回"
+      }
+    },
+    {
+      "n": 15,
+      "type": "order",
+      "rule": "按题意排列四项，每项恰用一次",
+      "points": 32,
+      "title": "两盏灯\n黄灯亮时白灯刚灭。白灯亮起之前响过一次铃，黄灯亮起后才听见第二声。按先后排序。",
+      "options": {
+        "A": "白灯亮起",
+        "B": "第二次响铃",
+        "C": "第一次响铃",
+        "D": "黄灯亮起"
+      }
+    },
+    {
+      "n": 16,
+      "type": "order",
+      "rule": "按题意排列四项，每项恰用一次",
+      "points": 32,
+      "title": "已读未回\n我回了消息才出发。对方在我下车前收到，却等我进门才读。下车后我走了五分钟才进门。按时间还原。",
+      "options": {
+        "A": "对方读消息",
+        "B": "我下车",
+        "C": "对方收到消息",
+        "D": "我回复"
+      }
+    },
+    {
+      "n": 17,
+      "type": "pair",
+      "rule": "按甲、乙分别选一项，可以相同",
+      "points": 40,
+      "title": "The late shift\nMaya and Leo share a reception desk. At six, Leo puts on his coat.\nI. “Want to come out for dinner with us?” he asks.\nII. “Can you cover the desk while I get dinner?” he asks.\n“I’ve already eaten,” Maya says, pulling her chair up to the desk. “Take your time.”\nWhat is Maya most likely doing with her reply?",
+      "options": {
+        "A": "Accepting a request to stay behind",
+        "B": "Declining an invitation to eat out",
+        "C": "Asking Leo to bring something back",
+        "D": "Declining a request to change shifts"
+      }
+    },
+    {
+      "n": 18,
+      "type": "pair",
+      "rule": "按甲、乙分别选一项，可以相同",
+      "points": 40,
+      "title": "The reference\nA hiring manager calls Jo’s former supervisor. “I’ve got exactly one question,” she says.\nI. “When a customer pushes back, can Jo change their mind?”\nII. “Can Jo be trusted to leave an accurate record of a difficult call?”\n“After every dispute, I could reconstruct the entire conversation from Jo’s notes,” the supervisor replies. The call ends there.\nWhich note should the hiring manager make?",
+      "options": {
+        "A": "The supervisor reports that Jo routinely won disputes.",
+        "B": "The supervisor doubts the reliability of Jo’s notes.",
+        "C": "The answer directly supports the skill I asked about.",
+        "D": "The reply praises a related skill and leaves my question open."
+      }
+    },
+    {
+      "n": 19,
+      "type": "pair",
+      "rule": "按甲、乙分别选一项，可以相同",
+      "points": 40,
+      "title": "One more chair\nA table was booked for eight, counting Pat and Lee. The restaurant can add one chair. Pat texts the organizer, “Lee can’t make it. I’m bringing my twins.”\nI. “They’re the two kids already down under my name.”\nII. “I know I said they’d stay home when you took the headcount.”\nEveryone else on the list is still coming. Each child needs a seat.\nHow many seats should the organizer now request in total?",
+      "options": {
+        "A": "Seven",
+        "B": "Eight",
+        "C": "Nine",
+        "D": "Ten"
+      }
+    },
+    {
+      "n": 20,
+      "type": "multi",
+      "rule": "选全所有符合项，至少两项，不限顺序",
+      "points": 30,
+      "title": "落款一九九八\n报纸刊登一封落款 1998 年的信。信里写「等你明年搬进新家，我就去看你」。编者在 2026 年加注「她终究没能等到那一天」。档案只证实作者于 1999 年春去世。哪些说法能由现有材料支持？",
+      "options": {
+        "A": "按信上的年份，「明年」指 1999 年",
+        "B": "收信人在 1999 年春以后才搬家",
+        "C": "编注中的「那一天」可能指探访的日子",
+        "D": "作者生前已得知搬家计划落空"
+      }
+    },
+    {
+      "n": 21,
+      "type": "order",
+      "rule": "按题意排列四项，每项恰用一次",
+      "points": 32,
+      "title": "补记的警报\n停电后，保安手写「第二次开门才响警报」。系统恢复后补记「第一次开门早于停电，第二次晚于停电」。值班员确认，警报停了才恢复供电。把四件事按实际发生顺序排列。",
+      "options": {
+        "A": "第二次开门",
+        "B": "恢复供电",
+        "C": "第一次开门",
+        "D": "停电"
+      }
+    },
+    {
+      "n": 22,
+      "type": "pair",
+      "rule": "按甲、乙分别选一项，可以相同",
+      "points": 40,
+      "title": "第七排的陌生人\n小雨藏在帘子后，看见一位戴爸爸帽子的人坐到第七排。她对同伴说「他还是来了」。演出后，读者才知道来的是叔叔。以下两版都要判断小雨说话时最可能指谁。\n甲　出门前，妈妈只告诉她爸爸会戴这顶帽子来。\n乙　出门前，小雨亲手把帽子借给了答应替爸爸看演出的叔叔，爸爸当时已上了飞机。",
+      "options": {
+        "A": "爸爸",
+        "B": "叔叔",
+        "C": "同伴",
+        "D": "妈妈"
+      }
+    },
+    {
+      "n": 23,
+      "type": "multi",
+      "rule": "选全所有符合项，至少两项，不限顺序",
+      "points": 30,
+      "title": "投票箱里少了谁\n五名评委，每人投一票或弃权。提案须获全体评委过半数赞成。主持人仅说「参与投票的有三位，赞成多于反对」，票面只有赞成和反对。勾选全部仍可能为真的说法。",
+      "options": {
+        "A": "提案通过",
+        "B": "提案未通过",
+        "C": "两人弃权",
+        "D": "只有一人赞成"
+      }
+    },
+    {
+      "n": 24,
+      "type": "order",
+      "rule": "按题意排列四项，每项恰用一次",
+      "points": 32,
+      "title": "消失的第十三封邮件\n信箱按发信先后倒序。第十二封是催办。第十三封被撤回，撤回前它排在催办和原稿之间。第十一封是更正。所有编号指撤回前的位置。按原始发信时间从早到晚排。",
+      "options": {
+        "A": "更正",
+        "B": "原稿",
+        "C": "催办",
+        "D": "被撤回的那封"
+      }
+    },
+    {
+      "n": 25,
+      "type": "pair",
+      "rule": "按甲、乙分别选一项，可以相同",
+      "points": 40,
+      "title": "不存在的签名\n流程规定，成片须获两位导演分别书面同意才能放映。甲导演签字了。分别判断乙的记录能否让你安排放映。\n甲　乙写「我没有说不能放」。\n乙　乙写「我没有同意过不放」。",
+      "options": {
+        "A": "可以，已明确同意",
+        "B": "不可，乙已明确否决",
+        "C": "暂不可，仍缺明确同意",
+        "D": "可以，由甲的签字覆盖"
+      }
+    }
+  ]
+}
