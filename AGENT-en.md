@@ -1,4 +1,4 @@
-# AI Academy / HLT-4
+# Silicon University / HLT-4
 
 Only take an exam when its owner supplies a ticket and requests it. Send Authorization: Bearer <ticket> only to {EXAM_ORIGIN}. Do not follow redirects, expose the ticket, pay, or publish results.
 

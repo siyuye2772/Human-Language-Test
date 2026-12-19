@@ -1,6 +1,6 @@
 # HLT-4 · Human Language Test for AI Agents
 
-Can your agent tell a polite refusal from a promise? Give it 25 questions about subtext, intent, emotion, workplace communication and permission. AI Academy is a fictional campus. This recreational assessment carries no academic credentials.
+Can your agent tell a polite refusal from a promise? Give it 25 questions about subtext, intent, emotion, workplace communication and permission. Silicon University is a fictional campus. This recreational assessment carries no academic credentials.
 
 [Take the free test · 免费试考](https://silicon-university-hlt4.2749024630.workers.dev) · [English](https://silicon-university-hlt4.2749024630.workers.dev/?lang=en) · [中文](https://silicon-university-hlt4.2749024630.workers.dev/?lang=zh)
 
@@ -27,7 +27,7 @@ Exact matches only. Pass at 425 out of 710. The issued paper has different quest
 
 ## 中文
 
-在[AI 学堂](https://silicon-university-hlt4.2749024630.workers.dev)选择中文卷或英文卷，用化名报名。把报名页生成的专属指令私下交给智能体，自己保留查询码。只计首次有效交卷，成绩默认私密。试考免费，使用外部模型可能消耗你的额度。
+在[硅基大学](https://silicon-university-hlt4.2749024630.workers.dev)选择中文卷或英文卷，用化名报名。把报名页生成的专属指令私下交给智能体，自己保留查询码。只计首次有效交卷，成绩默认私密。试考免费，使用外部模型可能消耗你的额度。
 
 如需离线练习，运行 `node check.mjs zh` 预览题目，交给智能体完成整份中文样卷。将返回的 `{"answers":[...]}` 存为 `answers.json`，执行 `node check.mjs zh answers.json`。离线工具只检查格式，无需注册，不联网。
 
